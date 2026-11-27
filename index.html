@@ -3,227 +3,404 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#eee8fb">
-  <meta name="description" content="مهارات Claude مجانية من قناة ماڤن لصناعة الأنيميشن. شوف الفيديو وحمّل المهارة مباشرة.">
-  <title>ماڤن | مهارات Claude مجانية</title>
-  <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#e0e5ec">
+  <meta name="description" content="مهارات Claude مجانية من قناة ماڤن لصناعة الأنيميشن، وماڤن برو: مهارة جديدة كل أسبوع، مراجعة قناتك واستشارة قبل النشر.">
+  <title>ماڤن | مهارات Claude وماڤن برو</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="maven.css">
-  <script src="maven.js" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Readex+Pro:wght@300..700&display=swap">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23e0e5ec'/%3E%3Cpath fill='%23222b3c' d='M12 47V17h8l9 15 9-15h8v30h-8V30l-9 14-9-14v17z'/%3E%3Ccircle cx='53' cy='44' r='4' fill='%23222b3c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="maven.css?v=18">
+  <meta name="maven-api" content="https://maven-pro.maven-pro-worker.workers.dev">
+  <script src="vendor/gsap-3.15.1.min.js" defer></script>
+  <script src="maven.js?v=13" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main" data-en="Skip to content">انتقل إلى المحتوى</a>
 
-  <header class="site-header shell">
-    <a class="wordmark" href="#top" aria-label="Maven" dir="ltr">MAVEN<span>.</span></a>
-    <nav aria-label="القائمة" data-en-label="Main navigation">
-      <a href="#skills" data-en="Skills">المهارات</a>
-      <a href="#install" data-en="How to install">طريقة التثبيت</a>
-      <a href="#pro" data-en="Coming soon">قريباً</a>
-    </nav>
-    <div class="header-actions">
-      <button class="pill language-switch" type="button" data-en="العربية" lang="en">English</button>
-      <a class="pill" href="https://t.me/Maveniq" target="_blank" rel="noopener"><span data-en="Telegram">تيليجرام</span> <span aria-hidden="true">↗</span></a>
-      <a class="pill dark" href="https://www.youtube.com/@maveniqq" target="_blank" rel="noopener"><span data-en="YouTube">يوتيوب</span> <span aria-hidden="true">↗</span></a>
+  <header class="pegbar">
+    <div class="shell pegbar-in">
+      <a class="wordmark" href="#top" aria-label="Maven" dir="ltr">MAVEN<span>.</span></a>
+      <nav aria-label="القائمة" data-en-label="Main navigation">
+        <a href="#pro" data-en="Maven Pro">ماڤن برو</a>
+        <a href="#skills" data-en="Free skills">المهارات المجانية</a>
+        <a href="#install" data-en="Install">التثبيت</a>
+      </nav>
+      <div class="pegbar-actions">
+        <a class="tab" href="https://www.youtube.com/@maveniqq" target="_blank" rel="noopener"><span data-en="YouTube">يوتيوب</span></a>
+        <button class="tab language-switch" type="button" data-en="العربية" lang="en">English</button>
+      </div>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
     <section class="hero shell" aria-labelledby="hero-title">
-      <p class="eyebrow" data-en="Free Claude skills from the Maven channel">مهارات Claude مجانية من قناة ماڤن</p>
-      <h1 id="hero-title" data-en="Make animation <strong>with Claude.</strong>">اصنع أنيميشن <strong>بـ Claude.</strong></h1>
-      <p class="hero-sub" data-en="Every skill from the videos, in one place. Watch the video, download the skill, and make your first film today.">كل المهارات اللي شرحتها بالفيديوهات، بمكان واحد. شوف الفيديو، حمّل المهارة، واصنع أول فيلم إلك اليوم.</p>
-      <div class="hero-actions">
-        <a class="pill dark" href="#skills"><span data-en="Browse the skills">تصفّح المهارات</span> <span aria-hidden="true">↓</span></a>
-        <span class="hero-note" data-en="8 skills · free download">٨ مهارات · تحميل مجاني</span>
+      <div class="hero-copy">
+        <h1 id="hero-title" data-en="Make animation<br>with <bdi>Claude</bdi>">اصنع أنيميشن<br>بـ <bdi>Claude</bdi></h1>
+        <p class="hero-sub" data-en="Start with eight free skills. In Maven Pro, get a new skill every week and personal feedback on your channel.">ابدأ بثمان مهارات مجانية. وبماڤن برو تحصل مهارة جديدة كل أسبوع ومراجعة شخصية لقناتك.</p>
+        <div class="hero-actions">
+          <a class="pill ghost hero-free" href="#skills"><span data-en="Browse free skills">تصفّح المهارات المجانية</span> <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="hero-pro" href="#pro" data-en="What’s in Pro?">شنو تحصل بالبرو؟</a>
+        </div>
+      </div>
+
+      <div class="offer" id="offer" data-until="2026-12-04T00:00:00+03:00">
+        <div class="stack" role="group" aria-label="فريمات من مهارات ماڤن" data-en-label="Frames from the Maven kits">
+          <div class="cels" id="frames">
+            <figure class="cel" data-position="0">
+              <div class="cel-art"><img src="media/maven-pro-v2-last-car-up.webp" width="720" height="1280" alt="شخصية مكعّبة بوشاح أحمر من أنيميشن آخر تلفريك" data-en-alt="A startled blocky character wearing a red scarf in The Last Car Up" decoding="async" fetchpriority="high"></div>
+            </figure>
+            <figure class="cel" data-position="1" aria-hidden="true">
+              <div class="cel-art"><img src="media/maven-pro-map-globe.webp" width="720" height="1280" alt="كرة الأرض من الفضاء مع ضوء أزرق حول الغلاف الجوي" data-en-alt="Earth from space with a blue glow around its atmosphere" decoding="async"></div>
+            </figure>
+            <figure class="cel cel-subject-low" data-position="3" aria-hidden="true">
+              <div class="cel-art"><img src="media/maven-pro-v2-midnight-town.webp" width="720" height="1280" alt="شخصية مكعّبة واقفة قرب محطة تلفريك ببلدة بالليل" data-en-alt="A blocky character outside a cable car station in a town at night" decoding="async" fetchpriority="low"></div>
+            </figure>
+            <figure class="cel cel-subject-low" data-position="2" aria-hidden="true">
+              <div class="cel-art"><img src="media/maven-pro-animate-octopus.webp" width="720" height="1280" alt="لقطة مقرّبة لأخطبوط وردي مرسوم تحت الماء" data-en-alt="A close-up of a pink octopus in a 2D underwater animation" decoding="async"></div>
+            </figure>
+          </div>
+          <div class="stack-caption">
+            <p aria-live="polite">
+              <span data-frame-name data-en="Roblox v2 · The Last Car Up"><bdi>Roblox v2</bdi> · آخر تلفريك</span>
+              <span data-frame-name data-en="Maven Map · Earth from space" hidden>ماڤن ماب · الأرض من الفضاء</span>
+              <span data-frame-name data-en="Roblox v2 · Midnight town" hidden><bdi>Roblox v2</bdi> · البلدة بالليل</span>
+              <span data-frame-name data-en="Maven Animate · The mother octopus" hidden>ماڤن أنيميت · الأخطبوط الأم</span>
+            </p>
+            <div class="stack-controls" hidden>
+              <button class="stack-prev" type="button" aria-label="الفريم السابق" data-en-label="Previous frame" aria-controls="frames" data-step="-1"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <button class="stack-next" type="button" aria-label="الفريم الجاي" data-en-label="Next frame" aria-controls="frames" data-step="1"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+          </div>
+        </div>
+        <div class="offer-payment">
+          <div class="paint">
+            <div class="paint-info">
+              <h2 class="paint-title" data-en="Maven Pro">ماڤن برو</h2>
+              <p class="paint-price"><strong dir="ltr" data-price-usd><span>2</span><span class="price-currency">$</span></strong> <span data-en="for 30 days">لـ ٣٠ يوم</span></p>
+            </div>
+            <!-- Lucian UX/UI Prompt #006 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#006 -->
+            <button class="ink-btn pro-subscribe" type="button"><span class="subscribe-label" data-en="Subscribe to Pro">اشترك بالبرو</span><span class="subscribe-wait" data-en="Opening Wayl…" hidden>نفتح وايل…</span></button>
+            <div class="pro-status" role="status" aria-live="polite" hidden></div>
+          </div>
+          <div class="offer-deadline" data-offer-only>
+            <p id="offer-date" data-offer-date>سعر الافتتاح لحد ٣ كانون الأول.</p>
+            <div class="countdown" role="timer" aria-labelledby="offer-date" aria-live="off" hidden>
+              <div><strong data-count></strong><span data-en="Days">يوم</span></div>
+              <div><strong data-count></strong><span data-en="Hours">ساعة</span></div>
+              <div><strong data-count></strong><span data-en="Min">دقيقة</span></div>
+              <div><strong data-count></strong><span data-en="Sec">ثانية</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pro" class="section pro" aria-labelledby="pro-title">
+      <div class="shell pro-grid">
+        <div class="pro-head">
+          <h2 id="pro-title" data-en="What you get with Maven Pro">شنو تحصل بماڤن برو</h2>
+          <p data-en="New skills and personal feedback, in a private Telegram group.">مهارات جديدة ومراجعة شخصية لقناتك بكروب تيليجرام خاص.</p>
+          <div class="join-guide">
+            <h3 data-en="How to join">شلون تنضم؟</h3>
+            <ol>
+              <li data-en="Pay through Wayl with a card or Zain Cash.">ادفع عبر وايل بالبطاقة أو زين كاش.</li>
+              <li data-en="Get your order code.">استلم كود طلبك.</li>
+              <li data-en="Open the Telegram bot to join.">افتح بوت تيليجرام حتى تنضم.</li>
+            </ol>
+          </div>
+        </div>
+        <div class="sheet">
+          <table class="dope">
+            <caption class="sr" data-en="Everything in Maven Pro">كل اللي ببرو</caption>
+            <colgroup><col><col class="c-note"></colgroup>
+            <tbody>
+              <tr class="scene"><th colspan="2" scope="rowgroup"><span data-en="Learn animation">تعلّم الأنيميشن</span></th></tr>
+              <tr><th scope="row" data-en="A new skill every week">مهارة جديدة كل أسبوع</th><td class="note" data-en="For your next video">لفيديوك الجاي</td></tr>
+              <tr><th scope="row" data-en="Master Claude Code animation">احتراف أنيميشن Claude Code</th><td class="note" data-en="idea to finished video">من الفكرة للفيديو</td></tr>
+              <tr><th scope="row" data-en="The full kits">الكتات الكاملة</th><td class="note" data-en="characters, sets, sounds">شخصيات، أماكن، أصوات</td></tr>
+              <tr><th scope="row" data-en="Early access and custom skills">وصول مبكر ومهارات مخصّصة</th><td class="note" data-en="before YouTube">قبل يوتيوب</td></tr>
+            </tbody>
+            <tbody>
+              <tr class="scene"><th colspan="2" scope="rowgroup"><span data-en="Grow your channel">كبّر قناتك</span></th></tr>
+              <tr><th scope="row" data-en="Channel review and YouTube secrets">مراجعة قناتك وأسرار يوتيوب</th><td class="note" data-en="title, thumbnail, first 3 seconds">العنوان، الثمبنيل، أول ٣ ثواني</td></tr>
+              <tr><th scope="row" data-en="Advice before you post">استشارة قبل النشر</th><td class="note" data-en="check the hook first">نشوف الهوك أول</td></tr>
+              <tr><th scope="row" data-en="A new niche every week">نيش جديد كل أسبوع</th><td class="note" data-en="with a first video idea">ويا أول فيديو</td></tr>
+            </tbody>
+            <tbody>
+              <tr class="scene"><th colspan="2" scope="rowgroup"><span data-en="Get help">احصل على مساعدة</span></th></tr>
+              <tr><th scope="row" data-en="A private creator group">كروب خاص للمبدعين</th><td class="note" data-en="ask and share">تسأل وتشارك</td></tr>
+              <tr><th scope="row" data-en="Help with setup">مساعدة بالتثبيت</th><td class="note" data-en="we fix it with you">نحلّها وياك</td></tr>
+            </tbody>
+          </table>
+          <div class="sheet-close">
+            <p class="paint-price"><strong dir="ltr" data-price-usd><span>2</span><span class="price-currency">$</span></strong> <span data-en="for 30 days. Any days left carry over when you renew.">لـ ٣٠ يوم. تجدّد بأي وقت والأيام الباقية تنضاف.</span></p>
+            <!-- Lucian UX/UI Prompt #379 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#379 -->
+            <button class="ink-btn pro-subscribe" type="button">
+              <span class="subscribe-label" data-en="Subscribe to Pro">اشترك بالبرو</span>
+              <span class="subscribe-wait" data-en="Opening Wayl…" hidden>نفتح وايل…</span>
+              <svg class="subscribe-flame" viewBox="16 4 88 138" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="subscribe-flame-outer" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#c64b32"/><stop offset="1" stop-color="#8c283f"/></linearGradient>
+                  <linearGradient id="subscribe-flame-inner" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffad55"/><stop offset="1" stop-color="#db582f"/></linearGradient>
+                  <linearGradient id="subscribe-flame-core" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff0be"/><stop offset="1" stop-color="#ffbf6d"/></linearGradient>
+                </defs>
+                <path fill="url(#subscribe-flame-outer)" d="M60 138C29 137 18 110 22 91C27 62 48 55 59 12C80 40 102 75 99 103C96 125 82 138 60 138Z"/>
+                <path fill="url(#subscribe-flame-inner)" d="M60 138C38 138 31 122 33 106C36 87 54 70 61 50C78 65 91 100 86 117C83 129 73 138 60 138Z"/>
+                <path fill="url(#subscribe-flame-core)" d="M60 138C48 138 44 130 45 121C46 109 55 100 60 90C77 106 79 126 68 134Z"/>
+              </svg>
+            </button>
+            <div class="pro-status" role="status" aria-live="polite" hidden></div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section id="skills" class="section skills" aria-labelledby="skills-title">
       <div class="shell">
         <div class="section-title">
-          <h2 id="skills-title" data-en="Watch it.<br>Download it.">شوفها.<br>حمّلها.</h2>
-          <p data-en="Each video explains one skill. The download button is right under it.">كل فيديو يشرح مهارة وحدة، وزر التحميل تحته مباشرة.</p>
+          <h2 id="skills-title" data-en="Free skills">المهارات المجانية</h2>
+          <p data-en="Preview each skill and download it for Claude.">شوف أمثلة المهارات وحمّلها لـ Claude.</p>
         </div>
 
-        <article class="skill skill-vertical">
-          <div class="reel-frame">
-            <video class="reel-video" src="media/maven-3d-v2-demo.mp4" poster="media/maven-3d-v2-demo.jpg" width="720" height="1280" muted loop playsinline autoplay preload="metadata" aria-label="مثال من ماڤن 3D v2: آخر تلفريك، عربة تنزل فارغة نص الليل وترجع بيها أحد" data-en-label="Maven 3D v2 example: The Last Car Up, a cable car that comes down empty at midnight and goes back up with someone inside"></video>
-            <button type="button" class="sound-toggle" aria-pressed="false" aria-label="شغّل الصوت" data-en-label="Turn sound on"><span aria-hidden="true">🔇</span></button>
-            <span class="new-badge" data-en="New">جديد</span>
-          </div>
-          <div class="skill-body">
-            <div class="skill-meta"><span class="skill-no" aria-hidden="true">01</span><span class="price" dir="ltr">$0 <small data-en="Free">مجاناً</small></span></div>
-            <h3 data-en="Maven 3D v2">ماڤن 3D v2</h3>
-            <p class="skill-video-title" data-en="Example: The Last Car Up, made with the skill">مثال: The Last Car Up، مصنوع بالمهارة</p>
-            <p data-en="The second version of the blocky 3D story kit, made for horror and mystery Shorts in Arabic or English. A whole harbor town built in code: a cliff cable car, a lighthouse, a sea cemetery, canals and pump halls, with new characters, kids and adults, and animated monsters that turn to look at you. Claude writes the story with a strong hook, a secret and an ending that shocks, picks the places and the cast, times every shot to its word, checks each frame before rendering, and adds real sounds. Use your own voice or ElevenLabs. No game footage, logos or characters, so your channel stays safe.">النسخة الثانية من كيت القصص ثلاثية الأبعاد بالشخصيات البلوكات، للرعب والغموض بالعربي أو الإنكليزي. مدينة ميناء كاملة مبنية بالكود: تلفريك على الجرف، فنار، مقبرة على البحر، قنوات ومضخات، وشخصيات جديدة كبار وزغار، ووحوش تتحرك وتلتفت عليك. Claude يكتب القصة بهوك قوي وسر ونهاية تصدم، يختار الأماكن والشخصيات، يربط كل لقطة بكلمتها، يشيّك كل فريم قبل الرندر، ويضيف أصوات حقيقية. تگدر تحط صوتك أو صوت من ElevenLabs. بدون لقطات أو شعارات أو شخصيات من الألعاب، فقناتك بأمان.</p>
-            <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Computer + GPU</li><li>Node + Python + ffmpeg</li></ul>
-            <a class="pill dark download" href="downloads/maven-3d-v2.zip" download><span data-en="Download the skill">حمّل المهارة</span> <span class="size" dir="ltr">ZIP · 3.4 MB</span></a>
-          </div>
-        </article>
+        <div class="skill-grid reels-grid">
+          <article id="skill-3d-v2" aria-labelledby="title-3d-v2" class="skill skill-vertical">
+            <div class="reel-frame">
+              <img class="reel-video" src="media/maven-3d-v2-demo.jpg" width="720" height="1280" alt="مثال من ماڤن 3D v2: آخر تلفريك، عربة تنزل فارغة نص الليل وترجع بيها أحد" data-en-alt="Maven 3D v2 example: The Last Car Up, a cable car that comes down empty at midnight and goes back up with someone inside" loading="lazy" decoding="async">
+              <button type="button" class="reel-play" data-src="media/maven-3d-v2-demo.mp4" aria-label="شغّل المثال" data-en-label="Play demo" aria-describedby="title-3d-v2" hidden><span class="play-icon" aria-hidden="true"></span></button>
+              <span class="new-badge" data-en="New">جديد</span>
+            </div>
+            <div class="skill-body">
+              <h3 id="title-3d-v2" data-en="Maven 3D v2">ماڤن 3D v2</h3>
+              <p class="skill-video-title" data-en="Example: The Last Car Up, made with the skill">مثال: The Last Car Up، مصنوع بالمهارة</p>
+              <p data-en="Blocky 3D horror and mystery Shorts: a harbor town built in code, new characters, moving monsters, real sounds.">قصص رعب وغموض بشخصيات بلوكات ثلاثية الأبعاد: مدينة ميناء مبنية بالكود، شخصيات جديدة، وحوش تتحرك، وأصوات حقيقية.</p>
+              <details class="requirements">
+                <summary data-en="Requirements">المتطلبات</summary>
+                <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Computer + GPU</li><li>Node + Python + ffmpeg</li></ul>
+              </details>
+              <a class="pill dark download" href="downloads/maven-3d-v2.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3-3 3 3 3-3M3 11v3h10v-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-en="Download free">حمّل مجاناً</span> <span class="size" dir="ltr">ZIP · 3.4 MB</span></a>
+            </div>
+          </article>
 
-        <article class="skill skill-vertical">
-          <div class="reel-frame">
-            <video class="reel-video" src="media/maven-gta-demo.mp4" poster="media/maven-gta-demo.jpg" width="720" height="1280" muted loop playsinline autoplay preload="metadata" aria-label="مثال من ماڤن جي تي أي: One Kick، مكينة صودا تبلع دولار وكل العلب توصل للميناء" data-en-label="Maven GTA example: One Kick, a soda machine eats a dollar and every can ends up at the marina"></video>
-            <button type="button" class="sound-toggle" aria-pressed="false" aria-label="شغّل الصوت" data-en-label="Turn sound on"><span aria-hidden="true">🔇</span></button>
-          </div>
-          <div class="skill-body">
-            <div class="skill-meta"><span class="skill-no" aria-hidden="true">02</span><span class="price" dir="ltr">$0 <small data-en="Free">مجاناً</small></span></div>
-            <h3 data-en="Maven GTA">ماڤن جي تي أي</h3>
-            <p class="skill-video-title" data-en="Example: One Kick, made with the skill">مثال: One Kick، مصنوع بالمهارة</p>
-            <p data-en="A whole 3D cartoon city in GTA style, built in code with free Blender: eight rigged characters, a seaside arcade, a marina workshop and a motel pool, with props that really move. Claude writes the script (chain-reaction stories or GTA VI secrets, researched with sources), places the cameras, renders, and adds real sounds, Arabic or English captions and a -14 LUFS master. Add your own characters and places in Blender. No game footage, logos or characters, so your channel stays safe.">مدينة كرتون ثلاثية الأبعاد كاملة بستايل GTA، مبنية بالكود ببلندر المجاني: ثمن شخصيات تتحرك، صالة ألعاب على البحر، ورشة بالميناء ومسبح فندق، وأغراض تشتغل صدك. Claude يكتب السكربت (قصص تتدحرج أو أسرار GTA 6 بمصادر)، يحط الكاميرات، يرندر، ويضيف أصوات حقيقية وكابشن عربي أو إنكليزي وصوت مضبوط على -14 LUFS. وتگدر تضيف شخصياتك وأماكنك ببلندر. بدون لقطات أو شعارات أو شخصيات من اللعبة، فقناتك بأمان.</p>
-            <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Computer + Blender 5.2</li><li>Python + ffmpeg</li></ul>
-            <a class="pill dark download" href="downloads/maven-gta.zip" download><span data-en="Download the skill">حمّل المهارة</span> <span class="size" dir="ltr">ZIP · 2.6 MB</span></a>
-          </div>
-        </article>
+          <article id="skill-gta" aria-labelledby="title-gta" class="skill skill-vertical">
+            <div class="reel-frame">
+              <img class="reel-video" src="media/maven-gta-demo.jpg" width="720" height="1280" alt="مثال من ماڤن جي تي أي: One Kick، مكينة صودا تبلع دولار وكل العلب توصل للميناء" data-en-alt="Maven GTA example: One Kick, a soda machine eats a dollar and every can ends up at the marina" loading="lazy" decoding="async">
+              <button type="button" class="reel-play" data-src="media/maven-gta-demo.mp4" aria-label="شغّل المثال" data-en-label="Play demo" aria-describedby="title-gta" hidden><span class="play-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="skill-body">
+              <h3 id="title-gta" data-en="Maven GTA">ماڤن جي تي أي</h3>
+              <p class="skill-video-title" data-en="Example: One Kick, made with the skill">مثال: One Kick، مصنوع بالمهارة</p>
+              <p data-en="A 3D cartoon city in GTA style, in free Blender: moving characters, cameras, real sounds, Arabic or English captions.">مدينة كرتون ثلاثية الأبعاد بستايل GTA ببلندر المجاني: شخصيات تتحرك، كاميرات، أصوات حقيقية وكابشن عربي أو إنكليزي.</p>
+              <details class="requirements">
+                <summary data-en="Requirements">المتطلبات</summary>
+                <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Computer + Blender 5.2</li><li>Python + ffmpeg</li></ul>
+              </details>
+              <a class="pill dark download" href="downloads/maven-gta.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3-3 3 3 3-3M3 11v3h10v-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-en="Download free">حمّل مجاناً</span> <span class="size" dir="ltr">ZIP · 2.6 MB</span></a>
+            </div>
+          </article>
 
-        <article class="skill skill-vertical">
-          <div class="reel-frame">
-            <img class="reel-video" src="media/maven-toon-frame.jpg" width="720" height="1280" alt="فريم من ماڤن تون: حجي يضحك وچايچي يقدّم استكان چاي بچايخانة، وبزونة" data-en-alt="A Maven Toon frame: a laughing hajji and a tea seller with a glass of tea in a tea house, with a cat" decoding="async">
-          </div>
-          <div class="skill-body">
-            <div class="skill-meta"><span class="skill-no" aria-hidden="true">03</span><span class="price" dir="ltr">$0 <small data-en="Free">مجاناً</small></span></div>
-            <h3 data-en="Maven Toon">ماڤن تون</h3>
-            <p class="skill-video-title" data-en="Example: a tea house frame made with the skill">مثال: فريم من چايخانة، مصنوع بالمهارة</p>
-            <p data-en="Turns a voice and a script into a vertical 2D cartoon Short, right from your phone with a free Claude account: no computer and no graphics card. Arab characters (hajji, hajjiya, teacher, students, tea seller, farmer, footballer, a cat and a camel), Arab places (tea house, souq, Tigris riverside, classroom, Baghdad rooftop), light that changes with the story, a camera that keeps moving, and Arabic captions word by word. No voice? It tells the story in captions only, and it can write the script for you in Iraqi, fusha or any dialect.">تعطيه الصوت والسكربت ويطلعلك كارتون شورت عمودي ثنائي الأبعاد، من موبايلك وبحساب Claude مجاني: بدون كمبيوتر وبدون كرت شاشة. شخصيات عربية (حجي، حجية، معلم، طلاب، چايچي، فلاح، لاعب طوبة، بزونة وجمل)، أماكن عربية (چايخانة، سوق، شط دجلة، صف، سطح بيت بغدادي)، ضوء يتغيّر ويا القصة، كاميرا ما توقف، وكابشن عربي كلمة بكلمة. ما عندك صوت؟ يحچي القصة بالكابشن بس، ويكتبلك السكربت بالعراقي أو الفصحى أو أي لهجة.</p>
-            <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude app or Claude Code</li><li>Python</li><li>No GPU</li></ul>
-            <a class="pill dark download" href="downloads/maven-toon-skill.zip" download><span data-en="Download the skill">حمّل المهارة</span> <span class="size" dir="ltr">ZIP · 2.5 MB</span></a>
-          </div>
-        </article>
+          <article id="skill-toon" aria-labelledby="title-toon" class="skill skill-vertical">
+            <div class="reel-frame">
+              <img class="reel-video" src="media/maven-toon-frame.jpg" width="720" height="1280" loading="lazy" alt="فريم من ماڤن تون: حجي يضحك وچايچي يقدّم استكان چاي بچايخانة، وبزونة" data-en-alt="A Maven Toon frame: a laughing hajji and a tea seller with a glass of tea in a tea house, with a cat" decoding="async">
+            </div>
+            <div class="skill-body">
+              <h3 id="title-toon" data-en="Maven Toon">ماڤن تون</h3>
+              <p class="skill-video-title" data-en="Example: a tea house frame made with the skill">مثال: فريم من چايخانة، مصنوع بالمهارة</p>
+              <p data-en="Give it a voice and a script and get an Arab 2D cartoon Short from your phone, on a free Claude account.">تعطيه صوت وسكربت، ويطلعلك كارتون شورت عربي من موبايلك، بحساب Claude مجاني وبدون كرت شاشة.</p>
+              <details class="requirements">
+                <summary data-en="Requirements">المتطلبات</summary>
+                <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude app or Claude Code</li><li>Python</li><li>No GPU</li></ul>
+              </details>
+              <a class="pill dark download" href="downloads/maven-toon-skill.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3-3 3 3 3-3M3 11v3h10v-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-en="Download free">حمّل مجاناً</span> <span class="size" dir="ltr">ZIP · 2.5 MB</span></a>
+            </div>
+          </article>
 
-        <article class="skill skill-vertical">
-          <div class="reel-frame">
-            <video class="reel-video" src="media/maven-reels-demo.mp4" poster="media/maven-reels-demo.jpg" width="720" height="1280" muted loop playsinline autoplay preload="metadata" aria-label="مثال من ماڤن ريلز: إعلان محل ورد ستيمي" data-en-label="Maven Reels example: the Stemmy flower-shop ad"></video>
-            <button type="button" class="sound-toggle" aria-pressed="false" aria-label="شغّل الصوت" data-en-label="Turn sound on"><span aria-hidden="true">🔇</span></button>
-          </div>
-          <div class="skill-body">
-            <div class="skill-meta"><span class="skill-no" aria-hidden="true">04</span><span class="price" dir="ltr">$0 <small data-en="Free">مجاناً</small></span></div>
-            <h3 data-en="Maven Reels">ماڤن ريلز</h3>
-            <p class="skill-video-title" data-en="Example: Stemmy, an ad for a made-up flower shop, made with the skill">مثال: ستيمي، إعلان لمحل ورد وهمي، مصنوع بالمهارة</p>
-            <p data-en="Give it any reel you like and it measures the style: cuts, pace, colours and sound. Then it writes a script in the same structure and draws a full vertical ad in code for your shop or project, in Arabic or English, word by word with the voice. Comes with five free skills for Instagram, marketing and animation.">تعطيه أي ريل يعجبك، ويحلل الستايل مالته: القطعات، السرعة، الألوان والصوت. بعدين يكتب سكربت بنفس الترتيب ويرسم إعلان عمودي كامل بالكود لمحلك أو مشروعك، بالعربي أو الإنكليزي، كلمة بكلمة ويا الصوت. ووياه خمس مهارات مجانية للإنستا والتسويق والأنيميشن.</p>
-            <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Node 18+</li><li>ffmpeg</li><li>Python</li></ul>
-            <a class="pill dark download" href="downloads/maven-reels.zip" download><span data-en="Download the skill">حمّل المهارة</span> <span class="size" dir="ltr">ZIP · 2.9 MB</span></a>
-          </div>
-        </article>
+          <article id="skill-reels" aria-labelledby="title-reels" class="skill skill-vertical">
+            <div class="reel-frame">
+              <img class="reel-video" src="media/maven-reels-demo.jpg" width="720" height="1280" alt="مثال من ماڤن ريلز: إعلان محل ورد ستيمي" data-en-alt="Maven Reels example: the Stemmy flower-shop ad" loading="lazy" decoding="async">
+              <button type="button" class="reel-play" data-src="media/maven-reels-demo.mp4" aria-label="شغّل المثال" data-en-label="Play demo" aria-describedby="title-reels" hidden><span class="play-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="skill-body">
+              <h3 id="title-reels" data-en="Maven Reels">ماڤن ريلز</h3>
+              <p class="skill-video-title" data-en="Example: Stemmy, an ad for a made-up flower shop, made with the skill">مثال: ستيمي، إعلان لمحل ورد وهمي، مصنوع بالمهارة</p>
+              <p data-en="Give it a reel you like; it reads the style and draws a vertical ad in the same rhythm for your shop.">تعطيه ريل يعجبك، ويحلل ستايله ويرسملك إعلان عمودي بنفس الإيقاع لمحلك أو مشروعك.</p>
+              <details class="requirements">
+                <summary data-en="Requirements">المتطلبات</summary>
+                <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Node 18+</li><li>ffmpeg</li><li>Python</li></ul>
+              </details>
+              <a class="pill dark download" href="downloads/maven-reels.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3-3 3 3 3-3M3 11v3h10v-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-en="Download free">حمّل مجاناً</span> <span class="size" dir="ltr">ZIP · 2.9 MB</span></a>
+            </div>
+          </article>
 
-        <article class="skill skill-vertical">
-          <div class="reel-frame">
-            <video class="reel-video" src="media/maven-map-demo.mp4" poster="media/maven-map-demo.jpg" width="720" height="1280" muted loop playsinline autoplay preload="metadata" aria-label="مثال من ماڤن ماب: نهر النيل" data-en-label="Maven Map example: the Nile"></video>
-            <button type="button" class="sound-toggle" aria-pressed="false" aria-label="شغّل الصوت" data-en-label="Turn sound on"><span aria-hidden="true">🔇</span></button>
-          </div>
-          <div class="skill-body">
-            <div class="skill-meta"><span class="skill-no" aria-hidden="true">05</span><span class="price" dir="ltr">$0 <small data-en="Free">مجاناً</small></span></div>
-            <h3 data-en="Maven Map">ماڤن ماب</h3>
-            <p class="skill-video-title" data-en="Example: the Nile, made with the skill">مثال: نهر النيل، مصنوع بالمهارة</p>
-            <p data-en="Turns a script or voiceover into a vertical map Short on real satellite imagery. A 3D globe dives from space down to a street with no cut, countries light up in place, routes glow, ships move, and Arabic or English captions follow every word.">يحوّل السكربت أو الصوت إلى فيديو خرائط عمودي على صور أقمار صناعية حقيقية. كرة أرضية ثلاثية الأبعاد تنزل من الفضاء لحد الشارع بدون قطع، الدول تتلوّن بمكانها، الطرق تضوي، السفن تتحرك، والترجمة بالعربي أو الإنكليزي تمشي ويا كل كلمة.</p>
-            <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Node</li><li>ffmpeg</li><li>Python</li><li>GPU</li></ul>
-            <a class="pill dark download" href="downloads/maven-map-skill.zip" download><span data-en="Download the skill">حمّل المهارة</span> <span class="size" dir="ltr">ZIP · 5 MB</span></a>
-          </div>
-        </article>
+          <article id="skill-map" aria-labelledby="title-map" class="skill skill-vertical">
+            <div class="reel-frame">
+              <img class="reel-video" src="media/maven-map-demo.jpg" width="720" height="1280" alt="مثال من ماڤن ماب: نهر النيل" data-en-alt="Maven Map example: the Nile" loading="lazy" decoding="async">
+              <button type="button" class="reel-play" data-src="media/maven-map-demo.mp4" aria-label="شغّل المثال" data-en-label="Play demo" aria-describedby="title-map" hidden><span class="play-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="skill-body">
+              <h3 id="title-map" data-en="Maven Map">ماڤن ماب</h3>
+              <p class="skill-video-title" data-en="Example: the Nile, made with the skill">مثال: نهر النيل، مصنوع بالمهارة</p>
+              <p data-en="Vertical map Shorts on real satellite imagery: a globe that dives from space down to the street.">فيديو خرائط عمودي على صور أقمار صناعية حقيقية: كرة أرضية تنزل من الفضاء لحد الشارع.</p>
+              <details class="requirements">
+                <summary data-en="Requirements">المتطلبات</summary>
+                <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Node</li><li>ffmpeg</li><li>Python</li><li>GPU</li></ul>
+              </details>
+              <a class="pill dark download" href="downloads/maven-map-skill.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3-3 3 3 3-3M3 11v3h10v-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-en="Download free">حمّل مجاناً</span> <span class="size" dir="ltr">ZIP · 5 MB</span></a>
+            </div>
+          </article>
+        </div>
 
-        <article class="skill">
-          <div class="video" data-yt="nRmB2ytmdOM">
-            <button type="button" class="video-play" aria-label="شغّل الفيديو" data-en-label="Play video">
-              <img src="https://i.ytimg.com/vi/nRmB2ytmdOM/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async">
-              <span class="play-icon" aria-hidden="true">▶</span>
-            </button>
-          </div>
-          <div class="skill-body">
-            <div class="skill-meta"><span class="skill-no" aria-hidden="true">06</span><span class="price" dir="ltr">$0 <small data-en="Free">مجاناً</small></span></div>
-            <h3 data-en="Maven Animate">ماڤن أنيميت</h3>
-            <p class="skill-video-title" lang="ar" dir="rtl">كيف تصنع فيديو أنيميشن كامل بالعربي باستخدام Claude</p>
-            <p data-en="Turns an Arabic or English script into a narrated flat-vector explainer about animals or science. Right-to-left captions, swimming animals, counters and word-by-word text, rendered in code up to 4K.">يحوّل سكربت عربي أو إنكليزي إلى فيديو شرح أنيميشن عن الحيوانات أو العلوم، بصوت وترجمة من اليمين لليسار، وحيوانات تتحرك، وعدّادات، ونص يظهر كلمة كلمة. كله يترندر بالكود لحد 4K.</p>
-            <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Node 18+</li><li>ffmpeg</li><li>Python</li></ul>
-            <a class="pill dark download" href="downloads/maven-animate.zip" download><span data-en="Download the skill">حمّل المهارة</span> <span class="size" dir="ltr">ZIP · 457 KB</span></a>
-          </div>
-        </article>
+        <h3 class="tutorial-title" data-en="YouTube tutorials">شروحات يوتيوب</h3>
+        <div class="skill-grid tutorial-grid">
+          <article id="skill-animate" aria-labelledby="title-animate" class="skill">
+            <div class="video" data-yt="nRmB2ytmdOM">
+              <a class="video-play" href="https://www.youtube.com/watch?v=nRmB2ytmdOM" aria-label="شغّل الشرح" data-en-label="Play tutorial" aria-describedby="title-animate">
+                <img src="media/maven-animate-tutorial.webp" width="768" height="432" alt="" loading="lazy" decoding="async">
+                <span class="play-icon" aria-hidden="true"></span>
+              </a>
+            </div>
+            <div class="skill-body">
+              <h3 id="title-animate" data-en="Maven Animate">ماڤن أنيميت</h3>
+              <p data-en="Turns an Arabic or English script into an animated explainer about animals or science, up to 4K.">يحوّل سكربت عربي أو إنكليزي لفيديو شرح أنيميشن عن الحيوانات أو العلوم، لحد 4K.</p>
+              <a class="watch-on-youtube" href="https://www.youtube.com/watch?v=nRmB2ytmdOM" title="كيف تصنع فيديو أنيميشن كامل بالعربي باستخدام Claude" target="_blank" rel="noopener" data-en="Watch on YouTube" hidden>شوفه على يوتيوب</a>
+              <details class="requirements">
+                <summary data-en="Requirements">المتطلبات</summary>
+                <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Node 18+</li><li>ffmpeg</li><li>Python</li></ul>
+              </details>
+              <a class="pill dark download" href="downloads/maven-animate.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3-3 3 3 3-3M3 11v3h10v-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-en="Download free">حمّل مجاناً</span> <span class="size" dir="ltr">ZIP · 457 KB</span></a>
+            </div>
+          </article>
 
-        <article class="skill">
-          <div class="video" data-yt="e6u0iFtRds0">
-            <button type="button" class="video-play" aria-label="شغّل الفيديو" data-en-label="Play video">
-              <img src="https://i.ytimg.com/vi/e6u0iFtRds0/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async">
-              <span class="play-icon" aria-hidden="true">▶</span>
-            </button>
-          </div>
-          <div class="skill-body">
-            <div class="skill-meta"><span class="skill-no" aria-hidden="true">07</span><span class="price" dir="ltr">$0 <small data-en="Free">مجاناً</small></span></div>
-            <h3 data-en="Maven 3D">ماڤن 3D</h3>
-            <p class="skill-video-title" lang="ar" dir="rtl">كيف تصنع أنيميشن روبلوكس المشهور باستخدام Claude</p>
-            <p data-en="“In this world…” story Shorts with blocky 3D characters, in Arabic or English. Script formula, fast narrator voice, one-word captions, real 3D renders with depth of field and motion blur, and a finished vertical video.">قصص قصيرة بأسلوب «في هذا العالم…» بشخصيات ثلاثية الأبعاد مكعّبة، بالعربي أو الإنكليزي. فيها طريقة كتابة السكربت، صوت الراوي، ترجمة كلمة بكلمة، ورندر 3D حقيقي بعمق ميدان وحركة كاميرا، وتطلع فيديو عمودي جاهز.</p>
-            <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Node 20+</li><li>ffmpeg</li><li>Python</li></ul>
-            <a class="pill dark download" href="downloads/maven-3d-skill.zip" download><span data-en="Download the skill">حمّل المهارة</span> <span class="size" dir="ltr">ZIP · 2.4 MB</span></a>
-          </div>
-        </article>
+          <article id="skill-3d" aria-labelledby="title-3d" class="skill">
+            <div class="video" data-yt="e6u0iFtRds0">
+              <a class="video-play" href="https://www.youtube.com/watch?v=e6u0iFtRds0" aria-label="شغّل الشرح" data-en-label="Play tutorial" aria-describedby="title-3d">
+                <img src="media/maven-3d-tutorial.webp" width="768" height="432" alt="" loading="lazy" decoding="async">
+                <span class="play-icon" aria-hidden="true"></span>
+              </a>
+            </div>
+            <div class="skill-body">
+              <h3 id="title-3d" data-en="Maven 3D">ماڤن 3D</h3>
+              <p data-en="“In this world…” stories with blocky 3D characters, in Arabic or English, with real 3D renders.">قصص «في هذا العالم…» بشخصيات مكعّبة ثلاثية الأبعاد، بالعربي أو الإنكليزي، ورندر 3D حقيقي.</p>
+              <a class="watch-on-youtube" href="https://www.youtube.com/watch?v=e6u0iFtRds0" title="كيف تصنع أنيميشن روبلوكس المشهور باستخدام Claude" target="_blank" rel="noopener" data-en="Watch on YouTube" hidden>شوفه على يوتيوب</a>
+              <details class="requirements">
+                <summary data-en="Requirements">المتطلبات</summary>
+                <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Node 20+</li><li>ffmpeg</li><li>Python</li></ul>
+              </details>
+              <a class="pill dark download" href="downloads/maven-3d-skill.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3-3 3 3 3-3M3 11v3h10v-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-en="Download free">حمّل مجاناً</span> <span class="size" dir="ltr">ZIP · 2.4 MB</span></a>
+            </div>
+          </article>
 
-        <article class="skill">
-          <div class="video" data-yt="vvfR2qmqH34">
-            <button type="button" class="video-play" aria-label="شغّل الفيديو" data-en-label="Play video">
-              <img src="https://i.ytimg.com/vi/vvfR2qmqH34/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async">
-              <span class="play-icon" aria-hidden="true">▶</span>
-            </button>
+          <article id="skill-cartoon" aria-labelledby="title-cartoon" class="skill">
+            <div class="video" data-yt="vvfR2qmqH34">
+              <a class="video-play" href="https://www.youtube.com/watch?v=vvfR2qmqH34" aria-label="شغّل الشرح" data-en-label="Play tutorial" aria-describedby="title-cartoon">
+                <img src="media/cartoon-short-kit-tutorial.webp" width="768" height="432" alt="" loading="lazy" decoding="async">
+                <span class="play-icon" aria-hidden="true"></span>
+              </a>
+            </div>
+            <div class="skill-body">
+              <h3 id="title-cartoon" data-en="Cartoon Short Kit">كارتون شورت</h3>
+              <p data-en="Voice in, a finished vertical cartoon out, with music and sound effects. No GPU needed.">تعطيه الصوت ويطلعلك كارتون عمودي كامل، بموسيقى ومؤثرات، وبدون كرت شاشة.</p>
+              <a class="watch-on-youtube" href="https://www.youtube.com/watch?v=vvfR2qmqH34" title="كيف تصنع الانمشن المشهور باستخدام Claude (مهارة وحدة)" target="_blank" rel="noopener" data-en="Watch on YouTube" hidden>شوفه على يوتيوب</a>
+              <details class="requirements">
+                <summary data-en="Requirements">المتطلبات</summary>
+                <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Node</li><li>ffmpeg</li><li>Python</li></ul>
+              </details>
+              <a class="pill dark download" href="downloads/cartoon-short-kit.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3-3 3 3 3-3M3 11v3h10v-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-en="Download free">حمّل مجاناً</span> <span class="size" dir="ltr">ZIP · 435 KB</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="more-coming">
+          <div>
+            <h3 data-en="A new skill every week in Maven Pro.">مهارة جديدة كل أسبوع بماڤن برو.</h3>
+            <p data-en="Pro members get every new skill first. Free skills still come to this page and the Telegram channel.">المشتركين بالبرو توصلهم كل مهارة جديدة أول. والمهارات المجانية تبقى تنزل بهذي الصفحة وبقناة التيليجرام.</p>
           </div>
-          <div class="skill-body">
-            <div class="skill-meta"><span class="skill-no" aria-hidden="true">08</span><span class="price" dir="ltr">$0 <small data-en="Free">مجاناً</small></span></div>
-            <h3 data-en="Cartoon Short Kit">كارتون شورت</h3>
-            <p class="skill-video-title" lang="ar" dir="rtl">كيف تصنع الانمشن المشهور باستخدام Claude (مهارة وحدة)</p>
-            <p data-en="Voice in, finished vertical cartoon out. 2D bean-head characters in a painted, inked 3D world, with a music bed and sound effects. No GPU needed.">تعطيه الصوت ويطلعلك كارتون عمودي كامل. شخصيات ثنائية الأبعاد بعالم ثلاثي الأبعاد مرسوم ومحبّر، مع موسيقى ومؤثرات صوتية. ما يحتاج كرت شاشة.</p>
-            <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Claude Code</li><li>Node</li><li>ffmpeg</li><li>Python</li></ul>
-            <a class="pill dark download" href="downloads/cartoon-short-kit.zip" download><span data-en="Download the skill">حمّل المهارة</span> <span class="size" dir="ltr">ZIP · 435 KB</span></a>
+          <div class="more-actions">
+            <a class="pill light" href="#pro"><span data-en="See Maven Pro">شوف ماڤن برو</span> <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="pill ghost" href="https://t.me/Maveniq" target="_blank" rel="noopener"><span data-en="Free Telegram channel">قناة التيليجرام المجانية</span> <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
-        </article>
-        <article class="more-coming">
-          <span class="more-badge" data-en="Coming soon">قريباً</span>
-          <h3 data-en="More skills and features on the way.">مهارات وميزات أكثر بالطريق.</h3>
-          <p data-en="New styles and tools are coming. Follow the channel or the Telegram so you don't miss them.">ستايلات وأدوات جديدة جاية. تابع القناة أو التيليجرام حتى ما تفوتك.</p>
-          <a class="pill light" href="https://t.me/Maveniq" target="_blank" rel="noopener"><span data-en="Join on Telegram">انضم للتيليجرام</span> <span aria-hidden="true">↗</span></a>
-        </article>
+        </div>
       </div>
     </section>
 
-    <section id="install" class="section install shell" aria-labelledby="install-title">
-      <div class="section-title">
-        <h2 id="install-title" data-en="Three steps<br>to your first film.">ثلاث خطوات<br>لأول فيلم.</h2>
-        <p data-en="Works on Windows, Mac and Linux.">يشتغل على ويندوز وماك ولينكس.</p>
-      </div>
-      <ol class="steps">
-        <li>
-          <strong data-en="Download and unzip">حمّل وفك الضغط</strong>
-          <span data-en="Unzip the file inside your Claude skills folder:">فك ضغط الملف داخل مجلد مهارات Claude:</span>
-          <code dir="ltr">~/.claude/skills/</code>
-        </li>
-        <li>
-          <strong data-en="Install the tools">ثبّت الأدوات</strong>
-          <span data-en="Open the folder in Claude Code and ask it to run the setup. It installs what the skill needs.">افتح المجلد بـ Claude Code واطلب منه يسوي الـ setup. هو يثبّت كل شي تحتاجه المهارة.</span>
-        </li>
-        <li>
-          <strong data-en="Ask for a video">اطلب الفيديو</strong>
-          <span data-en="Paste your script or idea and name the skill, for example:">الصق السكربت أو الفكرة واذكر اسم المهارة، مثلاً:</span>
-          <code dir="auto" data-en="Use maven-animate to make a video about octopuses">استخدم maven-animate واصنعلي فيديو عن الأخطبوط</code>
-        </li>
-      </ol>
-    </section>
-
-    <section id="pro" class="section pro" aria-labelledby="pro-title">
-      <div class="shell pro-inner">
-        <div>
-          <p class="eyebrow" data-en="Coming soon">قريباً</p>
-          <h2 id="pro-title" data-en="Maven Pro.<br>More skills, every month.">ماڤن برو.<br>مهارات أكثر، كل شهر.</h2>
-          <p data-en="A subscription for the bigger skills: new styles, longer films and early access before they reach YouTube. The free skills stay free.">اشتراك للمهارات الأكبر: ستايلات جديدة، أفلام أطول، ووصول مبكر قبل ما تنزل على يوتيوب. والمهارات المجانية تبقى مجانية.</p>
+    <section id="install" class="section install" aria-labelledby="install-title">
+      <div class="shell">
+        <div class="section-title">
+          <h2 id="install-title" data-en="Install a skill">ثبّت المهارة</h2>
+          <p data-en="Works on Windows, Mac and Linux.">يشتغل على ويندوز وماك ولينكس.</p>
         </div>
-        <div class="pro-actions">
-          <a class="pill light" href="https://www.youtube.com/@maveniqq?sub_confirmation=1" target="_blank" rel="noopener"><span data-en="Subscribe on YouTube">اشترك بالقناة</span> <span aria-hidden="true">↗</span></a>
-          <a class="pill ghost" href="https://t.me/Maveniq" target="_blank" rel="noopener"><span data-en="Join on Telegram">انضم للتيليجرام</span> <span aria-hidden="true">↗</span></a>
-          <a class="pill ghost" href="https://instagram.com/maven.iqq" target="_blank" rel="noopener"><span data-en="Follow on Instagram">تابعني بالإنستغرام</span> <span aria-hidden="true">↗</span></a>
-        </div>
+        <!-- Lucian UX/UI Prompt #008 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#008 -->
+        <ol class="steps">
+          <li>
+            <strong data-en="Download and unzip">حمّل وفك الضغط</strong>
+            <span data-en="Unzip the file inside your Claude skills folder:">فك ضغط الملف داخل مجلد مهارات Claude:</span>
+            <div class="copy-row">
+              <code id="install-path" dir="ltr">~/.claude/skills/</code>
+              <button class="copy-action u008-btn" type="button" data-copy-target="install-path" aria-label="انسخ مسار التثبيت" data-en-label="Copy installation path" hidden><svg class="u008-cp" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></svg><svg class="u008-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 12.5l4.2 4.2L18.5 8"/></svg><span data-en="Copy">انسخ</span></button>
+            </div>
+          </li>
+          <li>
+            <strong data-en="Install the tools">ثبّت الأدوات</strong>
+            <span data-en="Open the folder in Claude Code and ask it to run the setup. It installs what the skill needs.">افتح المجلد بـ Claude Code واطلب منه يسوي الـ setup. هو يثبّت كل شي تحتاجه المهارة.</span>
+          </li>
+          <li>
+            <strong data-en="Ask for a video">اطلب الفيديو</strong>
+            <span data-en="Paste your script or idea and name the skill, for example:">الصق السكربت أو الفكرة واذكر اسم المهارة، مثلاً:</span>
+            <div class="copy-row">
+              <code id="install-prompt" dir="auto" data-en="Use maven-animate to make a video about octopuses">استخدم maven-animate واصنعلي فيديو عن الأخطبوط</code>
+              <button class="copy-action u008-btn" type="button" data-copy-target="install-prompt" aria-label="انسخ الأمر" data-en-label="Copy example prompt" hidden><svg class="u008-cp" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></svg><svg class="u008-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 12.5l4.2 4.2L18.5 8"/></svg><span data-en="Copy">انسخ</span></button>
+            </div>
+          </li>
+        </ol>
       </div>
+      <p class="sr" id="copy-status" role="status"></p>
     </section>
   </main>
 
-  <footer class="site-footer shell">
-    <span data-en="© 2026 Maven. Free to use for your videos. Please share this page instead of re-uploading the files.">© ٢٠٢٦ ماڤن. مجانية لصناعة فيديوهاتك. شارك رابط هذي الصفحة بدل ما ترفع الملفات من جديد.</span>
-    <a href="#top" data-en="Back to top ↑">للأعلى ↑</a>
+  <footer class="site-footer">
+    <div class="shell footer-in">
+      <a class="wordmark" href="#top" aria-label="Maven" dir="ltr">MAVEN<span>.</span></a>
+      <span data-en="© 2026 Maven. Free skills are free for your videos. Share this page instead of re-uploading the files.">© ٢٠٢٦ ماڤن. المهارات المجانية إلك ولفيديوهاتك. شارك رابط الصفحة بدل ما ترفع الملفات.</span>
+      <a href="https://t.me/Maveniq" target="_blank" rel="noopener" data-en="Free Telegram channel">قناة التيليجرام المجانية</a>
+    </div>
   </footer>
+
+  <dialog class="demo-dialog" aria-labelledby="demo-title">
+    <div class="demo-header">
+      <h2 id="demo-title"></h2>
+      <form method="dialog"><button class="demo-close" data-en="Close" autofocus>سكّر</button></form>
+    </div>
+    <video controls playsinline preload="none" aria-labelledby="demo-title"></video>
+  </dialog>
+
+  <dialog class="paid" aria-labelledby="paid-title">
+    <div class="paid-state" data-state="checking">
+      <span class="paid-spinner" aria-hidden="true"></span>
+      <h2 id="paid-title" data-en="Checking your payment">نتأكد من الدفع</h2>
+      <p data-en="This takes a few seconds.">ثواني وتخلص.</p>
+    </div>
+    <div class="paid-state" data-state="paid" hidden>
+      <span class="paid-tick" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <h2 id="paid-success-title" data-en="Payment received">وصل الدفع</h2>
+      <p data-en="One step left: open the bot and it lets you into the private group.">باقي خطوة وحدة: افتح البوت، وهو يدخلك للكروب الخاص.</p>
+      <div class="paid-code">
+        <span data-en="Your order code">كود طلبك</span>
+        <code id="paid-order-code" dir="ltr" data-code></code>
+        <button type="button" class="paid-copy" data-copy-target="paid-order-code"><span data-en="Copy code">انسخ الكود</span></button>
+      </div>
+      <p class="sr" id="paid-copy-status" role="status"></p>
+      <a class="pass-cta paid-bot" href="#" target="_blank" rel="noopener" data-en="Open the Maven Pro bot">افتح بوت ماڤن برو</a>
+      <p class="paid-hint" data-en="If the bot does not let you in by itself, paste the code in the chat.">إذا البوت ما دخلك تلقائياً، الصق الكود بالمحادثة.</p>
+    </div>
+    <div class="paid-state" data-state="pending" hidden>
+      <h2 id="paid-pending-title" data-en="Payment still processing">الدفع بعده قيد المعالجة</h2>
+      <p data-en="Wayl has not confirmed it yet. Refresh this page in a minute.">وايل بعده ما أكده. حدّث الصفحة بعد دقيقة.</p>
+    </div>
+    <div class="paid-state" data-state="failed" hidden>
+      <h2 id="paid-failed-title" data-en="The payment did not go through">الدفع ما كمل</h2>
+      <p data-en="Nothing was charged. You can try again.">ما انسحب منك شي. تگدر تحاول مرة ثانية.</p>
+    </div>
+    <form method="dialog"><button class="paid-close" data-en="Close">سكّر</button></form>
+  </dialog>
 </body>
 </html>
