@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e0e5ec">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>وصل الدفع | ماڤن برو</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Readex+Pro:wght@300..700&display=swap">
+  <link rel="stylesheet" href="maven.css?v=19">
+  <meta name="maven-api" content="https://maven-pro.maven-pro-worker.workers.dev">
+  <script src="receipt.js?v=1" defer></script>
+</head>
+<body class="receipt-page">
+  <header class="receipt-header">
+    <a class="wordmark" href="./" aria-label="Maven" dir="ltr">MAVEN<span>.</span></a>
+    <button class="tab language-switch" type="button" data-en="العربية" lang="en">English</button>
+  </header>
+
+  <main class="paid" data-receipt>
+    <section class="paid-state" data-state="checking">
+      <span class="paid-spinner" aria-hidden="true"></span>
+      <h1 tabindex="-1" data-en="Checking your payment">نتأكد من الدفع</h1>
+    </section>
+    <section class="paid-state" data-state="paid" hidden>
+      <span class="paid-tick" aria-hidden="true">✓</span>
+      <h1 tabindex="-1" data-en="Payment received">وصل الدفع</h1>
+      <div class="paid-code">
+        <span data-en="One-time code">كود الاستخدام الواحد</span>
+        <code dir="ltr" data-code></code>
+        <button type="button" class="paid-copy" data-en="Copy code">انسخ الكود</button>
+      </div>
+      <p class="paid-copy-status" role="status" hidden></p>
+      <p data-en="Open the bot, tap Start, and send the code. The bot will send your group link and approve your join request.">افتح البوت، اضغط Start وارسل الكود. البوت يدزلك رابط الكروب ويقبل طلب انضمامك.</p>
+      <a class="pass-cta" href="https://t.me/MavAsst_bot?start=site" data-en="Open the Telegram bot">افتح بوت تيليجرام</a>
+    </section>
+    <section class="paid-state" data-state="claimed" hidden>
+      <h1 tabindex="-1" data-en="Code already redeemed">الكود مستخدم</h1>
+      <p data-en="Open the bot with the Telegram account you used and send /me for your membership and group link.">افتح البوت من نفس حساب تيليجرام اللي استخدمته وارسل ‎/me‎ حتى تشوف اشتراكك ورابط الكروب.</p>
+      <a class="pass-cta" href="https://t.me/MavAsst_bot?start=site" data-en="Open the Telegram bot">افتح بوت تيليجرام</a>
+    </section>
+    <section class="paid-state" data-state="pending" hidden>
+      <h1 tabindex="-1" data-en="Payment not confirmed yet">الدفع بعده ما تأكد</h1>
+      <p data-en="Check again in a minute. If Wayl shows a completed payment, you can send the receipt to the bot for help.">جرّب تتحقق بعد دقيقة. إذا وايل يگول الدفع تم، تگدر تدز الوصل للبوت حتى نساعدك.</p>
+      <button type="button" class="pass-cta" data-retry data-en="Check again">تحقق مرة ثانية</button>
+      <a class="receipt-recovery" href="https://t.me/MavAsst_bot?start=site" data-en="Send a receipt to the bot">ارسل الوصل للبوت</a>
+    </section>
+    <section class="paid-state" data-state="failed" hidden>
+      <h1 tabindex="-1" data-en="Payment did not complete">الدفع ما كمل</h1>
+      <p data-en="If you see a charge, send your Wayl receipt to the bot for help.">إذا انسحب منك مبلغ، دز وصل وايل للبوت حتى نساعدك.</p>
+      <a class="receipt-recovery" href="https://t.me/MavAsst_bot?start=site" data-en="Send a receipt to the bot">ارسل الوصل للبوت</a>
+    </section>
+    <section class="paid-state" data-state="missing" hidden>
+      <h1 tabindex="-1" data-en="We couldn’t find your order">ما لگينا طلبك</h1>
+      <p data-en="Open this page in the browser you paid with, or send your Wayl receipt to the bot for help.">افتح هالصفحة بنفس المتصفح اللي دفعت منه، أو دز وصل وايل للبوت حتى نساعدك.</p>
+      <a class="receipt-recovery" href="https://t.me/MavAsst_bot?start=site" data-en="Send a receipt to the bot">ارسل الوصل للبوت</a>
+    </section>
+  </main>
+</body>
+</html>

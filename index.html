@@ -10,10 +10,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Readex+Pro:wght@300..700&display=swap">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23e0e5ec'/%3E%3Cpath fill='%23222b3c' d='M12 47V17h8l9 15 9-15h8v30h-8V30l-9 14-9-14v17z'/%3E%3Ccircle cx='53' cy='44' r='4' fill='%23222b3c'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="maven.css?v=18">
+  <link rel="stylesheet" href="maven.css?v=19">
   <meta name="maven-api" content="https://maven-pro.maven-pro-worker.workers.dev">
+  <script src="receipt.js?v=1" defer></script>
   <script src="vendor/gsap-3.15.1.min.js" defer></script>
-  <script src="maven.js?v=13" defer></script>
+  <script src="maven.js?v=14" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main" data-en="Skip to content">انتقل إلى المحتوى</a>
@@ -83,6 +84,7 @@
             <button class="ink-btn pro-subscribe" type="button"><span class="subscribe-label" data-en="Subscribe to Pro">اشترك بالبرو</span><span class="subscribe-wait" data-en="Opening Wayl…" hidden>نفتح وايل…</span></button>
             <div class="pro-status" role="status" aria-live="polite" hidden></div>
           </div>
+          <a class="receipt-recovery" href="receipt.html" data-en="Already paid? Open your receipt">دفعت؟ افتح وصل الدفع</a>
           <div class="offer-deadline" data-offer-only>
             <p id="offer-date" data-offer-date>سعر الافتتاح لحد ٣ كانون الأول.</p>
             <div class="countdown" role="timer" aria-labelledby="offer-date" aria-live="off" hidden>
@@ -105,9 +107,10 @@
             <h3 data-en="How to join">شلون تنضم؟</h3>
             <ol>
               <li data-en="Pay through Wayl with a card or Zain Cash.">ادفع عبر وايل بالبطاقة أو زين كاش.</li>
-              <li data-en="Get your order code.">استلم كود طلبك.</li>
-              <li data-en="Open the Telegram bot to join.">افتح بوت تيليجرام حتى تنضم.</li>
+              <li data-en="Copy your one-time code from the receipt page.">انسخ كود الاستخدام الواحد من وصل الدفع.</li>
+              <li data-en="Press Start in the Telegram bot and send the code to get your invite.">افتح بوت تيليجرام، اضغط Start وارسل الكود حتى يوصلك رابط الكروب.</li>
             </ol>
+            <a class="receipt-recovery" href="receipt.html" data-en="Already paid? Open your receipt">دفعت؟ افتح وصل الدفع</a>
           </div>
         </div>
         <div class="sheet">
@@ -373,34 +376,5 @@
     <video controls playsinline preload="none" aria-labelledby="demo-title"></video>
   </dialog>
 
-  <dialog class="paid" aria-labelledby="paid-title">
-    <div class="paid-state" data-state="checking">
-      <span class="paid-spinner" aria-hidden="true"></span>
-      <h2 id="paid-title" data-en="Checking your payment">نتأكد من الدفع</h2>
-      <p data-en="This takes a few seconds.">ثواني وتخلص.</p>
-    </div>
-    <div class="paid-state" data-state="paid" hidden>
-      <span class="paid-tick" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <h2 id="paid-success-title" data-en="Payment received">وصل الدفع</h2>
-      <p data-en="One step left: open the bot and it lets you into the private group.">باقي خطوة وحدة: افتح البوت، وهو يدخلك للكروب الخاص.</p>
-      <div class="paid-code">
-        <span data-en="Your order code">كود طلبك</span>
-        <code id="paid-order-code" dir="ltr" data-code></code>
-        <button type="button" class="paid-copy" data-copy-target="paid-order-code"><span data-en="Copy code">انسخ الكود</span></button>
-      </div>
-      <p class="sr" id="paid-copy-status" role="status"></p>
-      <a class="pass-cta paid-bot" href="#" target="_blank" rel="noopener" data-en="Open the Maven Pro bot">افتح بوت ماڤن برو</a>
-      <p class="paid-hint" data-en="If the bot does not let you in by itself, paste the code in the chat.">إذا البوت ما دخلك تلقائياً، الصق الكود بالمحادثة.</p>
-    </div>
-    <div class="paid-state" data-state="pending" hidden>
-      <h2 id="paid-pending-title" data-en="Payment still processing">الدفع بعده قيد المعالجة</h2>
-      <p data-en="Wayl has not confirmed it yet. Refresh this page in a minute.">وايل بعده ما أكده. حدّث الصفحة بعد دقيقة.</p>
-    </div>
-    <div class="paid-state" data-state="failed" hidden>
-      <h2 id="paid-failed-title" data-en="The payment did not go through">الدفع ما كمل</h2>
-      <p data-en="Nothing was charged. You can try again.">ما انسحب منك شي. تگدر تحاول مرة ثانية.</p>
-    </div>
-    <form method="dialog"><button class="paid-close" data-en="Close">سكّر</button></form>
-  </dialog>
 </body>
 </html>

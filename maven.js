@@ -141,9 +141,9 @@
   if (saved === 'en') apply('en');
 
   // ---------------- Maven Pro ----------------
-  // Subscribe -> the worker makes a Wayl link -> Wayl sends the buyer back with ?pro=return&ref=...
-  // -> we confirm the payment and show the order code + a button that opens the bot.
-  const local = /^(localhost|127.0.0.1)$/.test(location.hostname) && new URLSearchParams(location.search).get('api') === 'local';
+  // Wayl returns to receipt.html, which checks the payment with the worker.
+  const loopback = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  const local = loopback && new URLSearchParams(location.search).get('api') === 'local';
   const api = local ? 'http://localhost:8787' : document.querySelector('meta[name="maven-api"]')?.content ||
     (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? 'http://localhost:8787' : '');
   const params = new URLSearchParams(location.search);
@@ -370,7 +370,7 @@
     try {
       const r = await fetch(`${api}/api/checkout${ownerKey ? `?k=${encodeURIComponent(ownerKey)}` : ''}`, {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ returnTo: location.origin + location.pathname }),
+        body: JSON.stringify({ returnTo: new URL('receipt.html', location.href).href }),
       });
       const data = await r.json().catch(() => ({}));
       if (r.status === 503) {
@@ -379,7 +379,11 @@
       } else if (!r.ok || !data.url) {
         throw new Error(data.error || r.status);
       } else {
-        try { localStorage.setItem('maven-pro-ref', data.ref); } catch {}
+        try {
+          localStorage.setItem('maven-pro-ref', data.ref);
+          if (loopback) localStorage.setItem('maven-pro-local-api', String(local));
+        } catch {}
+        try { sessionStorage.setItem('maven-pro-ref', data.ref); } catch {}
         location.href = data.url;
         return;
       }
@@ -391,38 +395,4 @@
     if (wasFocused && document.activeElement === document.body) btn.focus({ preventScroll: true });
   }));
 
-  // Back from Wayl
-  let ref = params.get('ref') || params.get('referenceId');
-  if (!ref && params.get('pro') === 'return') { try { ref = localStorage.getItem('maven-pro-ref'); } catch {} }
-  const dialog = document.querySelector('.paid');
-  if (!ref || !/^pro-[0-9a-f-]{36}$/.test(ref) || !api || !dialog) return;
-
-  const state = (name) => {
-    dialog.querySelectorAll('.paid-state').forEach((el) => {
-      el.hidden = el.dataset.state !== name;
-      if (!el.hidden) dialog.setAttribute('aria-labelledby', el.querySelector('h2').id);
-    });
-  };
-  state('checking');
-  dialog.showModal();
-  dialog.addEventListener('close', () => history.replaceState(null, '', location.pathname + (ownerKey ? `?k=${encodeURIComponent(ownerKey)}` : '')));
-
-  const codeEl = dialog.querySelector('[data-code]');
-
-  let tries = 0;
-  const poll = async () => {
-    tries += 1;
-    try {
-      const o = await fetch(`${api}/api/order/${ref}`).then((r) => r.json());
-      if (o.status === 'paid') {
-        codeEl.textContent = o.code;
-        dialog.querySelector('.paid-bot').href = o.bot;
-        return state('paid');
-      }
-      if (o.status === 'failed') return state('failed');
-      if (tries < 20) return setTimeout(poll, 3000);
-    } catch (e) { console.error(e); }
-    state('pending');
-  };
-  poll();
 })();
