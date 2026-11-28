@@ -384,7 +384,12 @@
           if (loopback) localStorage.setItem('maven-pro-local-api', String(local));
         } catch {}
         try { sessionStorage.setItem('maven-pro-ref', data.ref); } catch {}
-        location.href = data.url;
+        const paymentUrl = new URL(data.url, location.href);
+        const displayedPrice = Date.now() < until ? price : regularPrice;
+        if (paymentUrl.origin === 'https://checkout.thewayl.com' && displayedPrice.endsWith('$')) {
+          paymentUrl.searchParams.set('currency', 'usd');
+        }
+        location.href = paymentUrl.href;
         return;
       }
     } catch (e) {
