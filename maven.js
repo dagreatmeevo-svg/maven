@@ -150,9 +150,10 @@
   const ownerKey = params.get('k');  // owner test checkouts before Wayl goes live
 
   const offer = document.querySelector('.offer');
-  let until = Date.parse(offer.dataset.until);
-  let price = '2$';
-  let regularPrice = '';
+  const campaignEnd = Date.parse(offer.dataset.until);
+  let until = campaignEnd;
+  let price = '6$';
+  let regularPrice = price;
   const priceFields = document.querySelectorAll('[data-price-usd]');
   const offerNote = document.querySelector('[data-offer-only]');
   const offerDate = offerNote.querySelector('[data-offer-date]');
@@ -161,7 +162,7 @@
   const countdownFormats = {};
   for (const [lang, locale] of [['ar', 'ar-IQ-u-nu-arab'], ['en', 'en-GB']]) {
     countdownFormats[lang] = {
-      date: new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', timeZone: 'Asia/Baghdad' }),
+      date: new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Baghdad' }),
       number: new Intl.NumberFormat(locale, { minimumIntegerDigits: 2, useGrouping: false }),
     };
   }
@@ -197,8 +198,8 @@
     offerNote.hidden = !showingOffer;
     if (!showingOffer) return;
 
-    const date = countdownFormats[html.lang].date.format(until - 1);
-    offerDate.textContent = t(`سعر الافتتاح لحد ${date}.`, `Launch price until ${date}.`);
+    const date = countdownFormats[html.lang].date.format(until);
+    offerDate.textContent = t(`السعر الحالي لغاية ${date} بتوقيت بغداد.`, `Current price through ${date} Baghdad time.`);
     countdown.hidden = false;
     tick();
   };
@@ -212,6 +213,11 @@
       regularPrice = Number.isFinite(p.regularIqd) ? `${p.regularIqd.toLocaleString('en-US')} IQD` : '';
       until = Number(p.promoUntil) || 0;
       const label = p.usd ? `${p.usd}$` : `${p.iqd.toLocaleString('en-US')} IQD`;
+      // Keep the shared countdown tied to the actual 30-day USD price.
+      if (!until && label === '6$' && p.days === 30 && p.open !== false) {
+        regularPrice = label;
+        until = campaignEnd;
+      }
       if (until) price = label;
       else regularPrice = label;
       renderPrice();

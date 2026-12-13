@@ -10,11 +10,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Readex+Pro:wght@300..700&display=swap">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23e0e5ec'/%3E%3Cpath fill='%23222b3c' d='M12 47V17h8l9 15 9-15h8v30h-8V30l-9 14-9-14v17z'/%3E%3Ccircle cx='53' cy='44' r='4' fill='%23222b3c'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="maven.css?v=20">
+  <link rel="stylesheet" href="maven.css?v=21">
   <meta name="maven-api" content="https://maven-pro.maven-pro-worker.workers.dev">
   <script src="receipt.js?v=1" defer></script>
   <script src="vendor/gsap-3.15.1.min.js" defer></script>
-  <script src="maven.js?v=15" defer></script>
+  <script src="maven.js?v=16" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main" data-en="Skip to content">انتقل إلى المحتوى</a>
@@ -45,7 +45,7 @@
         </div>
       </div>
 
-      <div class="offer" id="offer" data-until="2026-12-04T00:00:00+03:00">
+      <div class="offer" id="offer" data-until="2026-12-18T20:40:00+03:00">
         <div class="stack" role="group" aria-label="فريمات من مهارات ماڤن" data-en-label="Frames from the Maven kits">
           <div class="cels" id="frames">
             <figure class="cel" data-position="0">
@@ -78,7 +78,7 @@
           <div class="paint">
             <div class="paint-info">
               <h2 class="paint-title" data-en="Maven Pro">ماڤن برو</h2>
-              <p class="paint-price"><strong dir="ltr" data-price-usd><span>2</span><span class="price-currency">$</span></strong> <span data-en="for 30 days">لـ ٣٠ يوم</span></p>
+              <p class="paint-price"><strong dir="ltr" data-price-usd><span>6</span><span class="price-currency">$</span></strong> <span data-en="for 30 days">لـ ٣٠ يوم</span></p>
             </div>
             <!-- Lucian UX/UI Prompt #006 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#006 -->
             <button class="ink-btn pro-subscribe" type="button"><span class="subscribe-label" data-en="Subscribe to Pro">اشترك بالبرو</span><span class="subscribe-wait" data-en="Opening Wayl…" hidden>نفتح وايل…</span></button>
@@ -92,8 +92,8 @@
             </div>
           </div>
           <a class="receipt-recovery" href="receipt.html" data-en="Already paid? Open your receipt">دفعت؟ افتح وصل الدفع</a>
-          <div class="offer-deadline" data-offer-only>
-            <p id="offer-date" data-offer-date>سعر الافتتاح لحد ٣ كانون الأول.</p>
+          <div class="offer-deadline" data-offer-only hidden>
+            <p id="offer-date" data-offer-date>السعر الحالي لغاية ١٨ كانون الأول، ٨:٤٠ مساءً بتوقيت بغداد.</p>
             <div class="countdown" role="timer" aria-labelledby="offer-date" aria-live="off" hidden>
               <div><strong data-count></strong><span data-en="Days">يوم</span></div>
               <div><strong data-count></strong><span data-en="Hours">ساعة</span></div>
@@ -144,7 +144,7 @@
             </tbody>
           </table>
           <div class="sheet-close">
-            <p class="paint-price"><strong dir="ltr" data-price-usd><span>2</span><span class="price-currency">$</span></strong> <span data-en="for 30 days. Any days left carry over when you renew.">لـ ٣٠ يوم. تجدّد بأي وقت والأيام الباقية تنضاف.</span></p>
+            <p class="paint-price"><strong dir="ltr" data-price-usd><span>6</span><span class="price-currency">$</span></strong> <span data-en="for 30 days. Any days left carry over when you renew.">لـ ٣٠ يوم. تجدّد بأي وقت والأيام الباقية تنضاف.</span></p>
             <!-- Lucian UX/UI Prompt #379 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#379 -->
             <button class="ink-btn pro-subscribe" type="button">
               <span class="subscribe-label" data-en="Subscribe to Pro">اشترك بالبرو</span>
@@ -177,10 +177,28 @@
       <div class="shell">
         <div class="section-title">
           <h2 id="skills-title" data-en="Free skills">المهارات المجانية</h2>
-          <p data-en="Preview each skill and download it for Claude.">شوف أمثلة المهارات وحمّلها لـ Claude.</p>
+          <p data-en="Preview each skill and download it for free.">شوف أمثلة المهارات وحمّلها مجاناً.</p>
         </div>
 
         <div class="skill-grid reels-grid">
+          <article id="skill-what-if" aria-labelledby="title-what-if" class="skill skill-vertical">
+            <div class="reel-frame">
+              <img class="reel-video" src="media/what-if-free.jpg" width="720" height="810" alt="شخصية كرتونية تستعد للمواجهة على سطح المدرسة" data-en-alt="An animated character prepares for a rooftop showdown" loading="lazy" decoding="async">
+              <button type="button" class="reel-play" data-src="media/what-if-free.mp4" aria-label="شغّل المثال" data-en-label="Play demo" aria-describedby="title-what-if" hidden><span class="play-icon" aria-hidden="true"></span></button>
+              <span class="new-badge" data-en="New">جديد</span>
+            </div>
+            <div class="skill-body">
+              <h3 id="title-what-if" data-en="Maven What If">ماڤن ماذا لو؟</h3>
+              <p class="skill-video-title" data-en="Watch Last Bell · 39 seconds">شاهد آخر جرس · ٣٩ ثانية</p>
+              <p data-en="Turn a script into an animated What If story. Choose characters and sets, then time the action, camera moves and sound effects to your narration.">حوّل سكربتك إلى قصة «ماذا لو؟» بالأنيميشن. اختار الشخصيات والأماكن واضبط الحركة والكاميرا والمؤثرات الصوتية على تعليقك الصوتي.</p>
+              <details class="requirements">
+                <summary data-en="Requirements">المتطلبات</summary>
+                <ul class="needs" aria-label="المتطلبات" data-en-label="Requirements" dir="ltr"><li>Codex / Claude Code</li><li>Chrome / Chromium</li><li>Python 3.12 + FFmpeg + ffprobe</li><li data-en="Blender 5.2 only for editing sets" dir="auto">بلندر 5.2 لتعديل الأماكن فقط</li></ul>
+              </details>
+              <a class="pill dark download" href="downloads/what-if-free-skill.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3-3 3 3 3-3M3 11v3h10v-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-en="Download free">حمّل مجاناً</span> <span class="size" dir="ltr">ZIP · 28.6 MB</span></a>
+            </div>
+          </article>
+
           <article id="skill-map-v2" aria-labelledby="title-map-v2" class="skill skill-vertical">
             <div class="reel-frame">
               <img class="reel-video" src="media/maven-map-v2-demo.jpg" width="540" height="960" alt="مثال من ماڤن ماب: خريطة الإمبراطورية الرومانية فوق صور أقمار صناعية" data-en-alt="Maven Map example: the Roman Empire over satellite imagery" loading="lazy" decoding="async">

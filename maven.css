@@ -710,6 +710,8 @@ section[id], article[id] { scroll-margin-top: 1rem; }
 .demo-header h2 { font-size: 1.45rem; }
 .demo-close { min-height: 2.75rem; padding: .2rem .75rem; }
 .demo-dialog video { display: block; width: 100%; height: min(70dvh, 36rem); border-radius: var(--radius-media); background: #101b21; }
+.demo-dialog:has(video[src$="what-if-free.mp4"]) { width: min(100% - 2rem, 56rem); }
+.demo-dialog video[src$="what-if-free.mp4"] { height: auto; aspect-ratio: 16 / 9; max-height: 70dvh; }
 .demo-dialog[open] { animation: dialog-in .23s var(--ease); }
 @keyframes dialog-in { from { opacity: 0; transform: translateY(8px); } }
 
