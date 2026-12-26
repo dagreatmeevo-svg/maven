@@ -1,0 +1,7 @@
+Make a 10-second animation, 1920x1080, drawn and animated in code. No image or video generators. You may use public-domain photos only; list every source.
+Style: surreal paper collage. Old newspaper background, black-and-white cut-outs with a rough white scissor edge, printed dots, torn paper, one strong red.
+Scene: a portrait of a thinker from an old photo. The top of the head opens like a lid, and planets, birds, books and a rocket fly out. Paper hands slap each piece onto the page.
+Arabic title on torn paper: «الفكرة تبدأ هنا». Right to left, letters joined.
+Motion: 12 drawings per second, with tiny position shakes, like real stop motion.
+Add music, and paper, scissors and slap sounds. Use real recorded sounds and music from mixkit.co (free licence), each sound on its exact frame.
+Look at your frames before you finish and fix what looks wrong. Make visuals look better. Deliver one MP4.

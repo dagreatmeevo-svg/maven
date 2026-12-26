@@ -1,0 +1,6 @@
+Make a 12-second animation, 1920x1080, 30 fps, drawn entirely in code. No image or video generators.
+Style: black ink on warm paper, with one touch of red. Every shape is made of real brush strokes: thick to thin, dry edges, ink that bleeds into the paper.
+Scene: one brush stroke lands on the paper and becomes an Arabian horse while it is already running. The mane and tail arrive late and follow the body. Dust from the hooves is splashed ink. At the end the horse breaks back into strokes that become a flock of birds.
+The horse's legs must follow a correct gallop. Check them frame by frame.
+Add low drums, brush sounds and hooves that match the drawn steps. Use real recorded sounds and music from mixkit.co (free licence), each sound on its exact frame.
+Look at your frames before you finish and fix what looks wrong. Make visuals look better. Deliver one MP4.

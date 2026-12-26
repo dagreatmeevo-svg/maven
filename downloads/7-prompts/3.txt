@@ -1,0 +1,7 @@
+Use Blender from Python to make a 10-second 3D animation, 1920x1080, 24 fps. No downloaded models, no image or video generators.
+Style: a needle-felted wool world. Do not paint a wool texture: grow real fibres on every object, even on the smoke and the clouds. Loose hairs at the edges, uneven handmade shapes, soft window light, shallow depth of field.
+Scene: a small village on a hill with palm trees and a clay oven. A little wool train goes through it, and a child waves from a roof.
+Camera: slow and low, as if filming a real model on a table.
+Add gentle music, a steam train and birds. Use real recorded sounds and music from mixkit.co (free licence), each sound on its exact frame.
+Before the full render, show me one test frame. Then render numbered images so a crash loses nothing.
+Look at your frames before you finish and fix what looks wrong. Make visuals look better. Deliver one MP4.

@@ -1,0 +1,6 @@
+Make a 12-second animation in code that looks like the opening of a 16-bit adventure game. No image or video generators.
+Style: draw at 320x180 and enlarge 6 times with hard pixel edges, to 1920x1080. 32 colours at most, dithered sky, whole-pixel movement only, sprites at 10 to 12 drawings per second. Never smooth or blur a sprite.
+Scene: Sinbad runs along a harbour, jumps over barrels and collects gold coins. Day turns to sunset. He opens a chest and light bursts out.
+A dialogue box types in Arabic: «أهلاً بك يا سندباد!». Right to left, letters joined and easy to read.
+Add chiptune music, and jump, coin and chest sounds. Use real recorded sounds and music from mixkit.co (free licence), each sound on its exact frame.
+Look at your frames before you finish and fix what looks wrong. Make visuals look better. Deliver one MP4.

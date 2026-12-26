@@ -1,0 +1,6 @@
+Make a 12-second animation, 1920x1080, 30 fps, drawn entirely in code. No image or video generators.
+Style: isometric miniature world. True orthographic isometric camera, no perspective, soft shadows, warm pastel colours.
+Scene: old round Baghdad builds itself on a floating island. Ground tiles drop in as a wave from the centre. Walls grow up with a small overshoot, and each roof lands a moment after its walls. Then palm trees pop up, windows light one by one, boats move on the river and people walk in the market.
+Camera: slides only, never rotates. Pull back at the end to show the whole island.
+Add music and a soft sound for every landing. Use real recorded sounds and music from mixkit.co (free licence), each sound on its exact frame.
+Look at your frames before you finish and fix what looks wrong. Make visuals look better. Deliver one MP4.

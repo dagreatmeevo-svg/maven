@@ -1,0 +1,8 @@
+Make a 12-second motion graphics film, 1920x1080, 60 fps, in code. No image or video generators.
+Rule: one shape only, and it never disappears. No cuts and no fades. It keeps turning into the next object, exactly on the beat of the music:
+tea glass > sun > sunset over the sea > bird > paper plane > map pin > heart > the word «ماڤن».
+Every change passes through a simple circle first, with a small rotation and a 10 to 15% squash and stretch. Move fast in the middle and soft at both ends. Lines must never tangle.
+The background colour changes with every object. Flat, bold colours.
+Arabic word: right to left, letters joined.
+Add music on the beat and one sound per change. Use real recorded sounds and music from mixkit.co (free licence), each sound on its exact frame.
+Check the middle frame of every change and fix any broken shape. Make visuals look better. Deliver one MP4.

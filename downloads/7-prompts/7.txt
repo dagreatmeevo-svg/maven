@@ -1,0 +1,6 @@
+Make a 15-second film, 1920x1080, 30 fps, entirely in code. No image or video generators.
+Rule: one continuous camera move with no cuts and no fades. The camera only goes forward.
+Path: a galaxy > the Earth > the Arab world at night > the lights of Baghdad > one street > one window > a glass of tea on a table > a bubble on the tea > and inside the bubble, the same galaxy again, so the video loops.
+Each world must already be visible, very small, inside the one before it. Start slow, speed up through the middle, then land softly on the glass before the last dive.
+Add music, and wind, city and room sounds that change with the distance. Use real recorded sounds and music from mixkit.co (free licence), each sound on its exact frame.
+Check a frame every half second. If any join between two worlds is visible, fix it. Make visuals look better. Deliver one MP4.
