@@ -152,7 +152,7 @@
   const offer = document.querySelector('.offer');
   const campaignEnd = Date.parse(offer.dataset.until);
   let until = campaignEnd;
-  let price = '6$';
+  let price = '8$';
   let regularPrice = price;
   const priceFields = document.querySelectorAll('[data-price-usd]');
   const offerNote = document.querySelector('[data-offer-only]');
@@ -214,7 +214,7 @@
       until = Number(p.promoUntil) || 0;
       const label = p.usd ? `${p.usd}$` : `${p.iqd.toLocaleString('en-US')} IQD`;
       // Keep the shared countdown tied to the actual 30-day USD price.
-      if (!until && label === '6$' && p.days === 30 && p.open !== false) {
+      if (!until && label === '8$' && p.days === 30 && p.open !== false) {
         regularPrice = label;
         until = campaignEnd;
       }
