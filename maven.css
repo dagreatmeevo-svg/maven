@@ -817,3 +817,16 @@ section[id], article[id] { scroll-margin-top: 1rem; }
   }
   .play-icon::before { background: ButtonText; }
 }
+
+/* 1:1 coaching */
+.coach-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.2rem, 3vw, 2.4rem); margin-top: 2rem; }
+.coach-card { padding: clamp(1.4rem, 3vw, 2.2rem); border-radius: var(--radius-panel); box-shadow: var(--raised); }
+.coach-card.is-month { background: var(--pro-panel); color: var(--pro-ink); }
+.coach-card h3 { font: var(--title-weight) 2rem/1.2 var(--title); }
+.coach-price { margin-block: .4rem 0; font: var(--title-weight) 3.4rem/1.1 var(--title); color: var(--accent); text-align: start; }
+:root[dir="rtl"] .coach-price { text-align: right; }
+.coach-note { margin: 0 0 1rem; font-weight: 600; }
+.coach-card ul { margin: 0; padding-inline-start: 1.2rem; line-height: 2; }
+.coach-need { margin-top: 1.8rem; color: var(--soft-ink); }
+.coach-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
+@media (max-width: 740px) { .coach-grid { grid-template-columns: 1fr; } }
